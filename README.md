@@ -15,3 +15,8 @@ academique des etudiants.
 - Pandas
 - Scikit-learn
 - Git et GitHub
+
+## Fonctionnalités prévues
+- Prédire la réussite ou le risque d'échec d'un étudiant.
+- Afficher les indicateurs clés (notes, présence, absences, travaux).
+- Générer un résumé simple des résultats pour le suivi.
